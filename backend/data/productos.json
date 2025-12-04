@@ -1,0 +1,24 @@
+[
+  {
+    "id": 2,
+    "nombre": "Pantalón Adidas",
+    "precio": 40.5,
+    "categoria": 2,
+    "proveedor": 2
+  },
+  {
+    "id": 3
+  },
+  {
+    "nombre": "Gorra Gucci",
+    "precio": "70.50",
+    "categoria": 3,
+    "proveedor": 1,
+    "id": 4
+  },
+  {
+    "id": 5,
+    "nombre": "Lapicero",
+    "precio": 15
+  }
+]
